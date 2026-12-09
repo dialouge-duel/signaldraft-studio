@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://dialouge-duel.github.io/signaldraft-studio/sitemap.xml
