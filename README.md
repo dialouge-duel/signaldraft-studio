@@ -13,6 +13,10 @@ Responsive static website and operating toolkit for an independent B2B conversio
 - `PROJECT_TRACKER.csv` — starter pipeline tracker.
 - `EVIDENCE_TRAIL_TEMPLATE.md` — buyer signal register, claim ledger, conversion hypothesis and QA.
 - `PROMOTION_KIT.md` — free, permission-based promotion copy.
+- `SOCIAL_CONTENT_PACK.md` — organic post and community-response drafts.
+- `sample-evidence-pack.html` — public, clearly fictional example of the working method.
+- `favicon.svg` and `og-image.svg` — SignalDraft brand assets.
+- `PROMOTION_PLAYBOOK_2026-12-09.md` — positioning, market evidence, channels and acquisition guardrails.
 - `SITE_AUDIT.md` — competitive/product audit and launch standards.
 - `MARKET_INTELLIGENCE_2026-12-09.md` — market signals and product decisions.
 - `DAILY_OPERATIONS_2026-12-09.md` — dated acquisition status and blockers.
