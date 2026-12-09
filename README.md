@@ -1,0 +1,30 @@
+# SignalDraft Studio
+
+Responsive static website and operating toolkit for an independent B2B conversion and messaging studio.
+
+## Site
+- `index.html` — service landing page, clear scope/pricing references, illustrative examples, FAQ and browser-only Message Signal Check.
+- `404.html`, `robots.txt` — static hosting support.
+- `.github/workflows/pages.yml` — GitHub Pages deployment workflow.
+
+## Operating toolkit
+- `CLIENT_WORKFLOW.md` — enquiry-to-delivery process and stop conditions.
+- `CLIENT_INTAKE.md` — client briefing template.
+- `PROJECT_TRACKER.csv` — starter pipeline tracker.
+- `EVIDENCE_TRAIL_TEMPLATE.md` — buyer signal register, claim ledger, conversion hypothesis and QA.
+- `PROMOTION_KIT.md` — free, permission-based promotion copy.
+- `SITE_AUDIT.md` — competitive/product audit and launch standards.
+- `MARKET_INTELLIGENCE_2026-12-09.md` — market signals and product decisions.
+- `DAILY_OPERATIONS_2026-12-09.md` — dated acquisition status and blockers.
+- `PRIVACY.md` — current email-only privacy notice.
+
+## Important status
+The contact CTA opens an email draft to `prospectready.business@gmail.com`. It is not a server-backed form and does not send automatic notifications. No enquiry database or analytics are configured. Payment readiness is not verified.
+
+## GitHub Pages
+1. Open **Settings → Pages**.
+2. Under **Build and deployment**, select **GitHub Actions** as source.
+3. Open **Actions** and confirm the deployment workflow succeeds.
+4. Use the URL shown by the deployment job and test it on phone and desktop.
+
+No paid domain, hosting upgrade, ads, subscriptions or metered automation are authorised. Do not describe the site as live until the HTTPS deployment URL is verified.
