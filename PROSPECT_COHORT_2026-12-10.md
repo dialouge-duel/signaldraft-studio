@@ -47,6 +47,12 @@ Regards,
 SignalDraft Studio
 prospectready.business@gmail.com
 
+## Existing mailbox drafts / duplicate control
+- EnabledBrains and SAAP already have matching SignalDraft drafts in the dedicated mailbox (created 8 Dec 2026). Do not create or send duplicates.
+- Srida is a new researched candidate; this file contains its draft only. No email draft was created in Gmail.
+- RevOps Agentic also has an existing SignalDraft draft from 8 Dec; retain for duplicate control, but no sending until sender identity verification succeeds.
+- Other mailbox drafts were excluded where they belonged to a different offer or project.
+
 ## Qualification / sending gate
 - No buying intent, budget, deadline or decision-maker has been verified; these are cold-fit hypotheses.
 - Do not send until the dedicated mailbox's primary sender identity is freshly verified and existing drafts/sent history are checked for duplicates.
