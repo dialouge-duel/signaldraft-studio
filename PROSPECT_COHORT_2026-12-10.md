@@ -1,4 +1,4 @@
-# SignalDraft Studio — Prospect Cohort
+# BuyerSculpt Studio — Prospect Cohort
 Date: 10 December 2026
 Status: researched only; not contacted. Public contact details verified on company sites/search results. Fit is a hypothesis, not evidence of buying intent.
 
@@ -11,10 +11,10 @@ Draft:
 Subject: A buyer-path idea for EnabledBrains' software and AI services
 Hi EnabledBrains team,
 I came across your Hyderabad services page and noticed the breadth across custom software, ERP/CRM, AI agents, automation and SEO. For a buyer arriving with one urgent problem, a clear route from problem → relevant capability → proof → next step can make that breadth easier to navigate.
-I run SignalDraft Studio, a B2B conversion and messaging studio. I can share a concise, no-obligation three-point teardown of one service page, with the reasoning and suggested message hierarchy. If useful, a focused one-page rewrite is available from ₹5,000 under a defined scope.
+I run BuyerSculpt Studio, a B2B conversion and messaging studio. I can share a concise, no-obligation three-point teardown of one service page, with the reasoning and suggested message hierarchy. If useful, a focused one-page rewrite is available from ₹5,000 under a defined scope.
 Would that be useful for one priority service?
 Regards,
-SignalDraft Studio
+BuyerSculpt Studio
 prospectready.business@gmail.com
 
 ## 2) SAAP Technologies — Hyderabad enterprise IT / Salesforce / SAP / AI
@@ -26,10 +26,10 @@ Draft:
 Subject: Making SAAP's enterprise solution paths easier to choose
 Hi SAAP team,
 I noticed SAAP brings together Salesforce, SAP, AI, custom applications and managed IT across several industries. One useful messaging exercise may be to map the main buyer problems to the right solution path, then make the proof and next step for each path explicit.
-I run SignalDraft Studio, a B2B conversion and messaging studio. I can send a free three-point teardown of one priority service page. If the direction is useful, a one-page rewrite starts at ₹5,000 with a message map, headline/CTA options and one revision.
+I run BuyerSculpt Studio, a B2B conversion and messaging studio. I can send a free three-point teardown of one priority service page. If the direction is useful, a one-page rewrite starts at ₹5,000 with a message map, headline/CTA options and one revision.
 Would you be open to a short teardown of one service page?
 Regards,
-SignalDraft Studio
+BuyerSculpt Studio
 prospectready.business@gmail.com
 
 ## 3) Srida Infotech — Hyderabad enterprise software / AI integration
@@ -41,16 +41,16 @@ Draft:
 Subject: A clearer buyer route across Srida's enterprise capabilities
 Hi Srida team,
 I liked that your site explains the build, integration and run stages rather than presenting only a list of technologies. With capabilities spanning enterprise platforms, custom engineering and AI integration, a useful next refinement may be to connect each capability to the buyer role, trigger problem and a concrete next step.
-I run SignalDraft Studio, a B2B conversion and messaging studio. I can share a no-obligation three-point teardown of one service page. If useful, a focused one-page rewrite starts at ₹5,000 with a message map, headline/CTA options and one revision.
+I run BuyerSculpt Studio, a B2B conversion and messaging studio. I can share a no-obligation three-point teardown of one service page. If useful, a focused one-page rewrite starts at ₹5,000 with a message map, headline/CTA options and one revision.
 Would a short teardown of one priority page be useful?
 Regards,
-SignalDraft Studio
+BuyerSculpt Studio
 prospectready.business@gmail.com
 
 ## Existing mailbox drafts / duplicate control
-- EnabledBrains and SAAP already have matching SignalDraft drafts in the dedicated mailbox (created 8 Dec 2026). Do not create or send duplicates.
+- EnabledBrains and SAAP already have matching BuyerSculpt drafts in the dedicated mailbox (created 8 Dec 2026). Do not create or send duplicates.
 - Srida is a new researched candidate; this file contains its draft only. No email draft was created in Gmail.
-- RevOps Agentic also has an existing SignalDraft draft from 8 Dec; retain for duplicate control, but no sending until sender identity verification succeeds.
+- RevOps Agentic also has an existing BuyerSculpt draft from 8 Dec; retain for duplicate control, but no sending until sender identity verification succeeds.
 - Other mailbox drafts were excluded where they belonged to a different offer or project.
 
 ## Qualification / sending gate
