@@ -1,8 +1,8 @@
-# SignalDraft positioning, demand and discoverability plan — 11 December 2026
+# BuyerSculpt positioning, demand and discoverability plan — 11 December 2026
 
 ## Executive decision
 
-SignalDraft should compete as a **B2B Message-to-Conversion Studio**, not as a general copywriting agency. The initial market is IT/software development agencies and CRM/RevOps/customer-success consultancies. B2B digital agencies are a third segment; SaaS/AI is secondary until buyer evidence supports expansion.
+BuyerSculpt should compete as a **B2B Message-to-Conversion Studio**, not as a general copywriting agency. The initial market is IT/software development agencies and CRM/RevOps/customer-success consultancies. B2B digital agencies are a third segment; SaaS/AI is secondary until buyer evidence supports expansion.
 
 This is a positioning and validation decision, not a claim that product-market fit has been achieved. There are no verified paid projects or client outcome case studies to support a demand or performance claim yet.
 
@@ -19,13 +19,13 @@ This is a positioning and validation decision, not a claim that product-market f
 
 **Category:** B2B Message-to-Conversion Studio.
 
-**Positioning statement:** SignalDraft helps IT/software agencies and CRM/RevOps consultancies turn complex services into clear, credible website and email messages. The work starts with buyer/problem research, makes the offer and evidence explicit, then produces copy with claim verification, conversion QA and testable handoff recommendations.
+**Positioning statement:** BuyerSculpt helps IT/software agencies and CRM/RevOps consultancies turn complex services into clear, credible website and email messages. The work starts with buyer/problem research, makes the offer and evidence explicit, then produces copy with claim verification, conversion QA and testable handoff recommendations.
 
 **Short line:** Make complex offers easy to choose.
 
 **Supporting line:** AI-assisted speed. Human messaging judgement. Evidence you can inspect.
 
-**Avoid:** “AI-proof”, “guaranteed conversions”, “best agency”, “top-ranked”, “revenue growth guaranteed”, unsupported lift percentages, generic “full-service growth partner” claims, and claims that SignalDraft has proprietary data or client outcomes it does not possess.
+**Avoid:** “AI-proof”, “guaranteed conversions”, “best agency”, “top-ranked”, “revenue growth guaranteed”, unsupported lift percentages, generic “full-service growth partner” claims, and claims that BuyerSculpt has proprietary data or client outcomes it does not possess.
 
 ## Differentiation: make the evidence trail part of the deliverable
 
@@ -152,13 +152,13 @@ No more than five first-touch emails in a day; this is a ceiling, not a target. 
 
 - B2B discovery is increasingly self-directed and AI-assisted; implications: improve clarity, trust signals, content freshness and cross-channel consistency. (Forrester; Adobe)
 - Google's AI-search guidance continues to prioritise original helpful content, crawlability, page experience and accurate structured data—not a separate keyword trick. (Google 2026 guide)
-- Messaging/conversion competitors make diagnostic work, positioning artefacts and transparent scopes tangible. SignalDraft should compete on traceable evidence and precise segment fit, not copied packages or unsupported price comparisons. (Public competitor review recorded in MARKET_AND_OFFER_UPDATE_2026-12-11.md)
+- Messaging/conversion competitors make diagnostic work, positioning artefacts and transparent scopes tangible. BuyerSculpt should compete on traceable evidence and precise segment fit, not copied packages or unsupported price comparisons. (Public competitor review recorded in MARKET_AND_OFFER_UPDATE_2026-12-11.md)
 
 ## Success definition
 
-SignalDraft is not “on top” because a page exists or a workflow deploys. Progress means:
+BuyerSculpt is not “on top” because a page exists or a workflow deploys. Progress means:
 - The right buyers can find and understand the offer.
-- Prospects recognise a specific problem SignalDraft can solve.
+- Prospects recognise a specific problem BuyerSculpt can solve.
 - A buyer requests a teardown or quote.
 - A bounded project is approved and paid.
 - Delivery is accepted and can be evidenced.
