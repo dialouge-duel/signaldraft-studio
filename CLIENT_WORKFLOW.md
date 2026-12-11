@@ -1,4 +1,4 @@
-# SignalDraft Studio — Client Delivery Workflow
+# BuyerSculpt Studio — Client Delivery Workflow
 
 1. Enquiry received — assign Job ID; record date, source, company, contact, asset and requested outcome.
 2. Qualification — confirm B2B fit, buyer/audience, need, decision-maker, source material, budget fit and timing. Do not promise results.
