@@ -1,4 +1,4 @@
-# SignalDraft market and offer update — 11 December 2026
+# BuyerSculpt market and offer update — 11 December 2026
 
 ## Market scan
 
@@ -12,7 +12,7 @@ Reviewed current public positioning and offer pages from PitchKitchen's December
 - The recurring strategic sequence is research/listening → positioning decision → message architecture → page copy → launch/test. Writing before the positioning decision is consistently discouraged.
 - Agency websites increasingly need to explain AI-enabled products in buyer outcomes rather than feature novelty, while making the actual buyer and use case explicit.
 
-## SignalDraft decisions
+## BuyerSculpt decisions
 
 1. Keep the existing price references unchanged. Make the small paid pilot more concrete without changing price or making a new commitment: define the inputs, one-page boundary, evidence ledger, outputs, revision limit, and handoff.
 2. Make the free three-point teardown show three distinct things: buyer comprehension gap, proof/claim gap, and next-step friction. Each point should include an observable page example, why it matters, and one practical fix.
@@ -38,4 +38,4 @@ Close with one practical recommendation and offer the limited three-point teardo
 - Lion Words, B2B messaging work: https://www.lionwords.com/work
 - Category North, SaaS positioning walkthrough: https://categorynorth.com/walkthroughs/martech-saas-positioning/
 
-Competitor claims and case-study outcomes above are third-party statements, not verified SignalDraft results. This is a directional public-site review, not an exhaustive or independent audit.
+Competitor claims and case-study outcomes above are third-party statements, not verified BuyerSculpt results. This is a directional public-site review, not an exhaustive or independent audit.
