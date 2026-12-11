@@ -1,9 +1,9 @@
-# SignalDraft Studio — competitive and product audit
+# BuyerSculpt Studio — competitive and product audit
 
 Audit date: 8 December 2026
 
 ## Scope and limitation
-Reviewed available SignalDraft design/site records and public competitor material for Radix Communications, Brafton and Single Grain. This is a directional benchmark, not an exhaustive crawl. No live SignalDraft URL was available for production testing.
+Reviewed available BuyerSculpt design/site records and public competitor material for Radix Communications, Brafton and Single Grain. This is a directional benchmark, not an exhaustive crawl. No live BuyerSculpt URL was available for production testing.
 
 ## Gaps identified
 - Earlier portfolio copy contained placeholders and inconsistent positioning.
@@ -17,7 +17,7 @@ Reviewed available SignalDraft design/site records and public competitor materia
 - Radix: focused B2B technology positioning, expert interviews, peer review and defined workflow.
 - Brafton: visible case-study library and breadth across channels.
 - Single Grain: research-led copy process and explicit measurement.
-SignalDraft should not imitate agency scale or invent enterprise credentials. Its wedge is a focused, transparent, evidence-led copy process.
+BuyerSculpt should not imitate agency scale or invent enterprise credentials. Its wedge is a focused, transparent, evidence-led copy process.
 
 ## Quality standards
 Target WCAG 2.2 AA practices: semantic structure, keyboard use, visible focus, readable contrast, reduced motion and descriptive controls. Target Core Web Vitals good thresholds where measurable: LCP <= 2.5s, INP <= 200ms, CLS <= 0.1. Test mobile, links, keyboard, contrast, page speed and cross-browser behaviour after deployment.
