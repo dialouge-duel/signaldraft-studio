@@ -14,11 +14,11 @@ Candidate URL: https://dialouge-duel.github.io/signaldraft-studio/
 
 ## Not verified / release blockers
 
-- The public candidate URL could not be fetched in this run. Repository source presence is not proof of a public deployment.
+- GitHub Pages deployment workflow run `48738554495` completed successfully for the latest website-content commit `38a3366c02c1a94431458fe61785ff311b9dfa79`. The public candidate URL could not be independently fetched in this run, so the deployed page's visual rendering and real-device behaviour remain unverified.
 - The page's primary enquiry CTA is a mailto link, not a server-backed enquiry form. The homepage now states this explicitly and provides a prefilled email brief. Therefore successful submission, delivery and notification cannot be end-to-end tested from the website.
 - No completed mobile-device visual test, screen-reader test, keyboard-only full-flow test, contrast audit, or Core Web Vitals measurement is available in this run.
 - The privacy notice, enquiry data handling/retention, and explicit contact route need to be checked as a complete public journey before launch sign-off.
-- The latest commit has no workflow run returned by the commit-specific GitHub Actions lookup. This does not prove that no deployment exists, but it does not verify one either.
+- The latest website-content commit has a successful GitHub Pages workflow run. The current source is published by the configured deployment workflow; browser-level public verification is still pending.
 
 ## Latest code update — 11 December 2026
 
@@ -37,3 +37,13 @@ Commit `9b350d47d8cf121619b680dd66ad825c81ce59af` adds the two-industry teardown
 ## Next practical source improvement
 
 If no backend or form service can be used without additional cost, keep the mailto route honest and functional, but label it clearly as “Email BuyerSculpt” rather than implying a form submission. Do not add a paid or third-party form provider without approval.
+
+
+## Follow-up verification — 11 December 2026
+
+- Latest website-content commit: `38a3366c02c1a94431458fe61785ff311b9dfa79`.
+- GitHub Pages workflow run `48738554495` (run 80): completed successfully; build and deploy jobs both succeeded.
+- Sample evidence pack now has a canonical URL and social metadata, a prefilled three-point teardown brief, a clear one-page/limited-offer boundary, and privacy/contact links.
+- `robots.txt` exists and points crawlers to the sitemap.
+- Repository link and anchor checks found no duplicate IDs in the six primary HTML pages. This is a source-level check, not a browser test.
+- Sender identity verification remains unconfirmed because the Gmail send-as identity lookup failed; do not send outreach until the `prospectready.business@gmail.com` identity is confirmed as accepted/verified in Gmail.
