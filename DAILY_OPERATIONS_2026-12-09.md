@@ -1,7 +1,7 @@
-# SignalDraft daily operator log — 9 December 2026
+# BuyerSculpt daily operator log — 9 December 2026
 
 ## Acquisition pipeline
-- Four first-touch SignalDraft messages to B2B technology companies were confirmed sent on 7 December 2026: Astranova, Zoice, Zobique and Synergon.
+- Four first-touch BuyerSculpt messages to B2B technology companies were confirmed sent on 7 December 2026: Astranova, Zoice, Zobique and Synergon.
 - No reply from those four prospects was visible in the mailbox review.
 - Five additional first-touch messages prepared on 8 December remain drafts: Amwhiz, Indigrators, SAAP Technologies, EnabledBrains and RevOps Agentic.
 - One previously sent Tanaya AI message bounced with 550 5.1.0 Recipient not found; that address is suppressed and must not be retried.
@@ -11,10 +11,10 @@
 **Verified funnel:** 4 first-touch emails sent, 1 hard bounce (Tanaya, excluded from those four), 5 drafts awaiting sender verification, 0 prospect replies found, 0 qualified enquiries, 0 proposals, 0 paid jobs confirmed.
 
 ## Free promotion / infrastructure
-- A Google Business Profile welcome email does not confirm a SignalDraft profile exists or is verified.
+- A Google Business Profile welcome email does not confirm a BuyerSculpt profile exists or is verified.
 - A Cloudflare welcome email confirms onboarding only, not configured domain or active hosting.
-- No SignalDraft-specific GitHub repository was visible at the time of this log. Do not push to another project's repository.
-- No SignalDraft social brand was available in the connected Metricool account; do not publish through an unrelated brand.
+- No BuyerSculpt-specific GitHub repository was visible at the time of this log. Do not push to another project's repository.
+- No BuyerSculpt social brand was available in the connected Metricool account; do not publish through an unrelated brand.
 
 ## Product work
 Added a reusable Evidence Trail template, market intelligence and product decision log. The differentiator is an inspectable evidence trail—not a claim that AI cannot write.
