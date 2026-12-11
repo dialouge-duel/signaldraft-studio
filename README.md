@@ -1,4 +1,4 @@
-# SignalDraft Studio
+# BuyerSculpt Studio
 
 Responsive static website and operating toolkit for an independent B2B conversion and messaging studio.
 
@@ -15,7 +15,7 @@ Responsive static website and operating toolkit for an independent B2B conversio
 - `PROMOTION_KIT.md` — free, permission-based promotion copy.
 - `SOCIAL_CONTENT_PACK.md` — organic post and community-response drafts.
 - `sample-evidence-pack.html` — public, clearly fictional example of the working method.
-- `favicon.svg` and `og-image.svg` — SignalDraft brand assets.
+- `favicon.svg` and `og-image.svg` — BuyerSculpt brand assets.
 - `PROMOTION_PLAYBOOK_2026-12-09.md` — positioning, market evidence, channels and acquisition guardrails.
 - `SITE_AUDIT.md` — competitive/product audit and launch standards.
 - `MARKET_INTELLIGENCE_2026-12-09.md` — market signals and product decisions.
