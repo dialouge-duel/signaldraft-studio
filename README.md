@@ -24,6 +24,7 @@ Responsive static website and operating toolkit for an independent B2B conversio
 - `DAILY_OPERATIONS_2026-12-09.md` — dated acquisition status and blockers.
 - `PRIVACY.md` — source privacy notice.
 - `privacy.html` — public, linked privacy notice for the static site.
+- `BRAND_VALIDATION_2026-12-11.md` — preliminary BuyerSculpt screening record and outstanding legal-clearance gates.
 
 ## Important status
 The contact CTA opens an email draft to `prospectready.business@gmail.com`. It is not a server-backed form and does not send automatic notifications. No enquiry database or analytics are configured. Payment readiness is not verified.
