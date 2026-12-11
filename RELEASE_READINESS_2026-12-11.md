@@ -5,9 +5,9 @@ Candidate URL: https://dialouge-duel.github.io/signaldraft-studio/
 
 ## Verified in this run
 
-- The default-branch `index.html` exists and contains the charcoal / acid-lime / electric-pink SignalDraft identity.
+- The default-branch `index.html` exists and contains the charcoal / acid-lime / electric-pink BuyerSculpt identity.
 - The page has semantic section landmarks, a skip link, a labelled main navigation, visible keyboard focus styles, and reduced-motion handling.
-- The homepage links to `sample-evidence-pack.html` and uses a mailto CTA to the dedicated SignalDraft mailbox.
+- The homepage links to `sample-evidence-pack.html` and uses a mailto CTA to the dedicated BuyerSculpt mailbox.
 - A fresh market/offer update was committed on 11 December 2026 (commit `1a1acba82733c337ce81554e4c56827a746ca2d2`).
 
 ## Not verified / release blockers
@@ -30,4 +30,4 @@ Candidate URL: https://dialouge-duel.github.io/signaldraft-studio/
 
 ## Next practical source improvement
 
-If no backend or form service can be used without additional cost, keep the mailto route honest and functional, but label it clearly as “Email SignalDraft” rather than implying a form submission. Do not add a paid or third-party form provider without approval.
+If no backend or form service can be used without additional cost, keep the mailto route honest and functional, but label it clearly as “Email BuyerSculpt” rather than implying a form submission. Do not add a paid or third-party form provider without approval.
