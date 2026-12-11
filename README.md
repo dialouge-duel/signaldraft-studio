@@ -22,7 +22,8 @@ Responsive static website and operating toolkit for an independent B2B conversio
 - `POSITIONING_DEMAND_SEO_ROADMAP_2026-12-11.md` — positioning, segment focus, demand validation, SEO/AI discoverability and product roadmap.
 - `it-software-agencies.html` and `crm-revops-consultancies.html` — focused, buyer-intent pages for the initial target segments.
 - `DAILY_OPERATIONS_2026-12-09.md` — dated acquisition status and blockers.
-- `PRIVACY.md` — current email-only privacy notice.
+- `PRIVACY.md` — source privacy notice.
+- `privacy.html` — public, linked privacy notice for the static site.
 
 ## Important status
 The contact CTA opens an email draft to `prospectready.business@gmail.com`. It is not a server-backed form and does not send automatic notifications. No enquiry database or analytics are configured. Payment readiness is not verified.
