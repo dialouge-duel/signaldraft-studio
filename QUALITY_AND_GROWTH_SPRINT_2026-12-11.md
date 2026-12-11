@@ -12,7 +12,7 @@ Target a 9.5/10 standard through evidence, not cosmetic changes. No ranking, rev
 - Clarified that the main enquiry route opens the visitor's email app; it is not a website form.
 - Retained approved prices: homepage rewrite ₹5,000; service landing page ₹5,000; five-email sequence ₹3,500; three-page website copy ₹8,000–₹12,000.
 - Corrected homepage section numbering.
-- Deployment workflow was triggered for commit `9b350d47d8cf121619b680dd66ad825c81ce59af`; verify its final status before calling the update live.
+- GitHub Pages workflow run `48738554495` completed successfully for the latest website-content commit `38a3366c02c1a94431458fe61785ff311b9dfa79`. The public page still requires independent browser and mobile verification.
 
 ## P0 — launch and trust gates
 
@@ -21,7 +21,7 @@ Target a 9.5/10 standard through evidence, not cosmetic changes. No ranking, rev
 3. Test every internal link, email subject/body prefill, keyboard focus, mobile navigation, image/metadata loading and 404 route.
 4. Confirm the dedicated sender identity `prospectready.business@gmail.com` is verified before any outbound email. Until verified, do not send prospect outreach.
 5. Keep the enquiry route honest: email link only unless a secure, approved, zero-cost form is configured and end-to-end tested.
-6. Review privacy notice against actual practices before adding any analytics, form, mailing list or third-party service.
+6. Review privacy notice against actual practices before adding any analytics, form, mailing list or third-party service. The current static site has no enquiry form or analytics.
 
 ## P1 — convert proof into revenue
 
@@ -60,3 +60,11 @@ The 9.5 score is a target, not a guarantee. Re-score only when evidence supports
 Sources:
 - https://www.ipsos.com/sites/default/files/documents/2026-11/Ipsos%20B2B%20Buyer%20Journey%20Report.pdf
 - https://www.forrester.com/blogs/trust-but-verify-business-buyer-use-of-ai-search-matures/
+
+
+## Follow-up — 11 December 2026
+
+- Sample evidence pack metadata, CTA prefill, scope boundary and privacy/contact navigation improved.
+- `robots.txt` was checked and already references the sitemap.
+- Source-level checks found one H1 per primary page and no duplicate HTML IDs. No browser/device-level accessibility or visual pass has been completed.
+- Gmail's send-as verification status could not be retrieved through the connected mailbox tool. Outbound prospecting remains paused until the dedicated identity is confirmed as accepted in Gmail.
