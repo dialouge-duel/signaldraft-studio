@@ -1,4 +1,4 @@
-# SignalDraft Evidence Trail — project template
+# BuyerSculpt Evidence Trail — project template
 
 Keep client-supplied information distinct from independently verified facts and assumptions.
 
