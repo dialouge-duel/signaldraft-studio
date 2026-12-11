@@ -7,16 +7,22 @@ Candidate URL: https://dialouge-duel.github.io/signaldraft-studio/
 
 - The default-branch `index.html` exists and contains the charcoal / acid-lime / electric-pink BuyerSculpt identity.
 - The page has semantic section landmarks, a skip link, a labelled main navigation, visible keyboard focus styles, and reduced-motion handling.
-- The homepage links to `sample-evidence-pack.html` and uses a mailto CTA to the dedicated BuyerSculpt mailbox.
+- The homepage links to `sample-evidence-pack.html` and `teardown-examples.html`, and uses a mailto CTA to the dedicated BuyerSculpt mailbox.
+- Added `teardown-examples.html` with two clearly labelled hypothetical industry examples (IT/software and CRM/RevOps); added it to the sitemap and industry-page cross-links.
+- Clarified that enquiry CTAs open the visitor's email app rather than submitting a website form; retained existing price references.
 - A fresh market/offer update was committed on 11 December 2026 (commit `1a1acba82733c337ce81554e4c56827a746ca2d2`).
 
 ## Not verified / release blockers
 
 - The public candidate URL could not be fetched in this run. Repository source presence is not proof of a public deployment.
-- The page's primary enquiry CTA is a mailto link, not a server-backed enquiry form. Therefore successful submission, delivery and notification cannot be end-to-end tested from the website.
+- The page's primary enquiry CTA is a mailto link, not a server-backed enquiry form. The homepage now states this explicitly and provides a prefilled email brief. Therefore successful submission, delivery and notification cannot be end-to-end tested from the website.
 - No completed mobile-device visual test, screen-reader test, keyboard-only full-flow test, contrast audit, or Core Web Vitals measurement is available in this run.
 - The privacy notice, enquiry data handling/retention, and explicit contact route need to be checked as a complete public journey before launch sign-off.
 - The latest commit has no workflow run returned by the commit-specific GitHub Actions lookup. This does not prove that no deployment exists, but it does not verify one either.
+
+## Latest code update — 11 December 2026
+
+Commit `9b350d47d8cf121619b680dd66ad825c81ce59af` adds the two-industry teardown examples and homepage/industry-page navigation updates. GitHub Actions run `48737525980` was in progress at the time of this checkpoint; do not mark deployment complete until it concludes successfully and the public URL is independently tested.
 
 ## Required release gate
 
