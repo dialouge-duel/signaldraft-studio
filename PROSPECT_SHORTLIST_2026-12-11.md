@@ -1,4 +1,4 @@
-# SignalDraft prospect shortlist — 11 December 2026
+# BuyerSculpt prospect shortlist — 11 December 2026
 
 Research-only cohort. These are fit hypotheses, not qualified buyers. No outreach has been sent.
 
@@ -23,12 +23,12 @@ I was reviewing Hyderabad product engineering studios and noticed the practical 
 
 One opportunity worth checking is whether a visitor can quickly tell which path fits them—SaaS/product build, mobile/web platform, AI feature or workflow automation—and what a first engagement looks like.
 
-SignalDraft Studio helps technology and service teams make complex offers easier to understand through evidence-led website and email copy. I can share a short three-point teardown of one relevant service page if useful. No conversion-lift promises—just observable friction and practical copy recommendations.
+BuyerSculpt Studio helps technology and service teams make complex offers easier to understand through evidence-led website and email copy. I can share a short three-point teardown of one relevant service page if useful. No conversion-lift promises—just observable friction and practical copy recommendations.
 
 Would a short teardown of one service page be useful?
 
 Regards,
-SignalDraft Studio
+BuyerSculpt Studio
 prospectready.business@gmail.com
 
 ### SoftWorks Technologies
@@ -40,12 +40,12 @@ I noticed SoftWorks brings together web and mobile applications, product enginee
 
 With several distinct buying needs under one roof, a useful messaging check is whether each buyer can identify the right service path, the business problem it addresses and the next step without having to interpret a long capability list.
 
-SignalDraft Studio works on buyer-focused B2B website and email messaging. I can share a concise three-point teardown of one service page if that would be useful.
+BuyerSculpt Studio works on buyer-focused B2B website and email messaging. I can share a concise three-point teardown of one service page if that would be useful.
 
 Would you be open to a short teardown?
 
 Regards,
-SignalDraft Studio
+BuyerSculpt Studio
 prospectready.business@gmail.com
 
 ### CodePrism Technologies
@@ -55,12 +55,12 @@ Hi CodePrism team,
 
 Your “Your AI workforce. Custom built. Production-deployed.” positioning gives visitors a clear direction. The next useful check may be whether the page quickly shows which workflows or enterprise problems are a fit, what deployment involves and what evidence supports the claims.
 
-SignalDraft Studio helps B2B technology teams clarify complex offers through research-led messaging and carefully checked website copy. I can send a short three-point teardown of the relevant page if useful.
+BuyerSculpt Studio helps B2B technology teams clarify complex offers through research-led messaging and carefully checked website copy. I can send a short three-point teardown of the relevant page if useful.
 
 Would that be helpful?
 
 Regards,
-SignalDraft Studio
+BuyerSculpt Studio
 prospectready.business@gmail.com
 
 ### Skala Consultancy Services
@@ -70,12 +70,12 @@ Hi Skala team,
 
 I noticed Skala makes its Salesforce focus and consultation route clear. A useful next messaging check is whether buyers can distinguish implementation, customization, BI/analytics and broader transformation needs, and find proof or a next step matched to each one.
 
-SignalDraft Studio helps B2B service teams make those choices clearer through evidence-led website and email copy. I can share a short three-point teardown of one service page if useful.
+BuyerSculpt Studio helps B2B service teams make those choices clearer through evidence-led website and email copy. I can share a short three-point teardown of one service page if useful.
 
 Would you find that useful?
 
 Regards,
-SignalDraft Studio
+BuyerSculpt Studio
 prospectready.business@gmail.com
 
 ### DSquad Technologies
@@ -85,12 +85,12 @@ Hi DSquad team,
 
 I came across DSquad's enterprise mobile and web application development services. A useful buyer-clarity check is whether a prospective client can quickly connect the capabilities to a specific use case, delivery approach and reason to choose the right engagement.
 
-SignalDraft Studio helps technology businesses make complex services easier to understand through buyer-focused website and email copy. I can share a concise three-point teardown of one relevant page if useful.
+BuyerSculpt Studio helps technology businesses make complex services easier to understand through buyer-focused website and email copy. I can share a concise three-point teardown of one relevant page if useful.
 
 Would that be useful?
 
 Regards,
-SignalDraft Studio
+BuyerSculpt Studio
 prospectready.business@gmail.com
 
 ## Sending controls
