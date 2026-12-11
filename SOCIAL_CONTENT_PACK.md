@@ -1,7 +1,7 @@
-# SignalDraft Studio — Organic content pack
+# BuyerSculpt Studio — Organic content pack
 Updated 9 December 2026
 
-Use these as drafts for a dedicated SignalDraft-owned channel or communities that explicitly permit service promotion. Do not publish from CS Ops Lab or any unrelated account. Add the public site link only after deployment verification. Do not imply client work or measured outcomes.
+Use these as drafts for a dedicated BuyerSculpt-owned channel or communities that explicitly permit service promotion. Do not publish from CS Ops Lab or any unrelated account. Add the public site link only after deployment verification. Do not imply client work or measured outcomes.
 
 ## Post 1 — The evidence gap
 **Hook:** AI can write the claim. Who checks whether it's true?
@@ -12,7 +12,7 @@ A B2B homepage can sound polished and still make buyers work too hard:
 - Features are listed, but the business impact is unclear.
 - Every section asks the reader to do something different.
 
-At SignalDraft Studio, the work goes beyond the draft. We map buyer signals, record the evidence behind important claims, shape the message and QA the final copy.
+At BuyerSculpt Studio, the work goes beyond the draft. We map buyer signals, record the evidence behind important claims, shape the message and QA the final copy.
 
 AI-assisted speed. Human judgement. Evidence you can inspect.
 
@@ -48,7 +48,7 @@ Before a B2B page goes live, ask:
 This is the difference between polishing language and reducing messaging risk.
 
 ## Post 4 — What buyers get
-A SignalDraft project is designed to leave more than a document full of copy.
+A BuyerSculpt project is designed to leave more than a document full of copy.
 
 Depending on the agreed scope, the handoff can include:
 - Buyer-signal register: what the audience cares about and where the signal came from.
@@ -62,7 +62,7 @@ The point isn't paperwork. It's making the reasoning behind the words visible.
 ## Post 5 — Partner proposition
 Web and brand agencies: do you ever need a specialist B2B copy partner?
 
-SignalDraft Studio supports defined scopes:
+BuyerSculpt Studio supports defined scopes:
 - Homepage messaging
 - Service landing pages
 - Five-email sequences
@@ -79,7 +79,7 @@ AI is useful for outlining, alternatives and accelerating a first draft. The wea
 A useful homepage test: after five seconds, can a new visitor tell (1) who this is for, (2) what problem it solves, (3) why this offer is credible, and (4) what to do next? If not, don't start by adding more sections. Fix the audience, problem and offer statement first, then give each page section one job.
 
 ## Publishing checklist
-- [ ] Use a SignalDraft-owned account only.
+- [ ] Use a BuyerSculpt-owned account only.
 - [ ] Check platform and community promotion rules.
 - [ ] Add a specific example or useful answer; avoid link dumping.
 - [ ] Label all fictional examples.
