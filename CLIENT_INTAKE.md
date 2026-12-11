@@ -1,4 +1,4 @@
-# SignalDraft Studio — Client Intake Brief
+# BuyerSculpt Studio — Client Intake Brief
 
 Please provide only information needed for the copy project. Do not send passwords, payment credentials, identity documents or confidential customer records.
 
