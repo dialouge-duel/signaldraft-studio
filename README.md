@@ -19,6 +19,8 @@ Responsive static website and operating toolkit for an independent B2B conversio
 - `PROMOTION_PLAYBOOK_2026-12-09.md` — positioning, market evidence, channels and acquisition guardrails.
 - `SITE_AUDIT.md` — competitive/product audit and launch standards.
 - `MARKET_INTELLIGENCE_2026-12-09.md` — market signals and product decisions.
+- `POSITIONING_DEMAND_SEO_ROADMAP_2026-12-11.md` — positioning, segment focus, demand validation, SEO/AI discoverability and product roadmap.
+- `it-software-agencies.html` and `crm-revops-consultancies.html` — focused, buyer-intent pages for the initial target segments.
 - `DAILY_OPERATIONS_2026-12-09.md` — dated acquisition status and blockers.
 - `PRIVACY.md` — current email-only privacy notice.
 
