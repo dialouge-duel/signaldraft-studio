@@ -1,8 +1,8 @@
-# Privacy notice — SignalDraft Studio
+# Privacy notice — BuyerSculpt Studio
 
 **Last updated: 9 December 2026**
 
-SignalDraft Studio currently provides a direct email contact route. When you choose to contact us, information included in your email (such as your name, business email, company, project details and message) is processed to respond to your enquiry and assess whether we can help.
+BuyerSculpt Studio currently provides a direct email contact route. When you choose to contact us, information included in your email (such as your name, business email, company, project details and message) is processed to respond to your enquiry and assess whether we can help.
 
 - There is no website enquiry database or tracking form in this static launch version.
 - Do not include passwords, payment-card details, sensitive personal information or confidential customer data in an initial enquiry.
