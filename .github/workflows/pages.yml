@@ -1,4 +1,4 @@
-name: Deploy SignalDraft Studio to GitHub Pages
+name: Deploy BuyerSculpt Studio to GitHub Pages
 
 on:
   push:
