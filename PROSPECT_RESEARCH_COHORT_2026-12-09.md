@@ -1,4 +1,4 @@
-# SignalDraft — prospect research cohort
+# BuyerSculpt — prospect research cohort
 Research date: 9 December 2026
 Status: research candidates only; none contacted in this cohort.
 Source standard: public company website pages linked below. Fit is a hypothesis, not evidence of buying intent.
@@ -67,12 +67,12 @@ I was looking through your AI and web engineering offer. You cover a broad set o
 
 One opportunity worth testing: make the primary buyer and flagship use case more obvious before visitors reach the full service menu. That could help a visitor recognise which part of your offer is relevant to them faster.
 
-I run SignalDraft Studio, where we help B2B technology and service teams clarify their website messaging. Our process includes buyer context, a claim/evidence check and a documented QA handoff—not just a rewrite.
+I run BuyerSculpt Studio, where we help B2B technology and service teams clarify their website messaging. Our process includes buyer context, a claim/evidence check and a documented QA handoff—not just a rewrite.
 
 Would a short, free three-point teardown of your homepage be useful? I can focus specifically on offer hierarchy and the next step for a prospective buyer.
 
 Best,
-SignalDraft Studio
+BuyerSculpt Studio
 prospectready.business@gmail.com
 
 ### Ryvan Technologies
@@ -84,12 +84,12 @@ I reviewed your website and noticed the "one engagement from architecture throug
 
 A possible next step is to make the buyer journey even more specific: which business situation should lead someone toward an AI/automation engagement, and which should lead toward a software or cloud engagement?
 
-SignalDraft Studio helps B2B technology teams turn complex service portfolios into clearer buyer-led website messaging, with evidence checks and QA built into the process.
+BuyerSculpt Studio helps B2B technology teams turn complex service portfolios into clearer buyer-led website messaging, with evidence checks and QA built into the process.
 
 Would you be open to a free three-point review of the service hierarchy and calls to action? I can keep it to practical observations, with no obligation.
 
 Best,
-SignalDraft Studio
+BuyerSculpt Studio
 prospectready.business@gmail.com
 
 ### Worknique
@@ -101,12 +101,12 @@ I came across Worknique's website and liked the business-first framing: understa
 
 Because your capabilities span software, mobile, cloud, data, AI, QA and DevOps, one messaging question may be worth testing: can a new visitor quickly identify the primary problem Worknique is best positioned to solve, before scanning the wider catalogue?
 
-SignalDraft Studio helps B2B technology and service companies clarify that buyer path through focused homepage and service-page copy, including claim checks and a QA record.
+BuyerSculpt Studio helps B2B technology and service companies clarify that buyer path through focused homepage and service-page copy, including claim checks and a QA record.
 
 Would a free three-point teardown focused on the homepage's buyer path be useful?
 
 Best,
-SignalDraft Studio
+BuyerSculpt Studio
 prospectready.business@gmail.com
 
 ### AppSeed
@@ -118,12 +118,12 @@ I reviewed AppSeed's website. The problem-first opening—"Have a problem softwa
 
 One opportunity to explore is how the work/products section and the product, mobile and enterprise software services reinforce the same buyer journey. Bringing the most relevant proof closer to each service decision may help visitors understand fit more quickly.
 
-SignalDraft Studio helps B2B technology teams clarify website messaging and enquiry journeys, with buyer research, evidence-backed claims and documented QA.
+BuyerSculpt Studio helps B2B technology teams clarify website messaging and enquiry journeys, with buyer research, evidence-backed claims and documented QA.
 
 Would you find a free three-point review of that page flow useful?
 
 Best,
-SignalDraft Studio
+BuyerSculpt Studio
 prospectready.business@gmail.com
 
 ### Bluerang
@@ -135,10 +135,10 @@ I came across Bluerang's range across software, cybersecurity, cloud, hardware a
 
 A broad portfolio can serve many needs, but it can also leave a buyer wondering where to start. One useful test could be to make the main service routes more distinct—for example, the message for a security buyer versus a business looking for custom software.
 
-SignalDraft Studio helps B2B technology and service teams make complex offers easier to understand through focused website copy, claim checks and a documented QA handoff.
+BuyerSculpt Studio helps B2B technology and service teams make complex offers easier to understand through focused website copy, claim checks and a documented QA handoff.
 
 Would a free three-point homepage teardown focused on service hierarchy and buyer next steps be useful?
 
 Best,
-SignalDraft Studio
+BuyerSculpt Studio
 prospectready.business@gmail.com
